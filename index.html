@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سارا محمدی | فرانت‌اند دولوپر</title>
+  <meta name="description" content="پورتفولیو و رزومه سارا محمدی — توسعه‌دهنده فرانت‌اند فارسی.">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#F4F4F2;--surface:#FFFFFF;--text:#0A0A0A;--muted:#6B6B6B;--border:#E2E2E0;--accent:#0A0A0A}
+    [data-theme="dark"]{--bg:#0A0A0A;--surface:#111;--text:#F4F4F2;--muted:#AAA;--border:#222;--accent:#FFF}
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'Vazirmatn',sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
+    .container{max-width:1100px;margin:0 auto;padding:0 24px}
+    header{border-bottom:1px solid var(--border);padding:18px 0;position:sticky;top:0;background:var(--bg);z-index:10}
+    nav{display:flex;justify-content:space-between;align-items:center}.logo{font-weight:700}.theme-toggle{background:none;border:1px solid var(--border);padding:6px 14px;border-radius:4px;cursor:pointer;color:var(--text);font-family:inherit}
+    .hero{padding:110px 0;text-align:center}.hero h1{font-size:clamp(2.3rem,5vw,3.4rem);margin-bottom:16px}.hero p{color:var(--muted);max-width:680px;margin:0 auto 32px}
+    .btn{display:inline-block;background:var(--accent);color:var(--bg);padding:14px 28px;text-decoration:none;border-radius:4px;font-weight:500;margin:6px}
+    section{padding:80px 0;border-top:1px solid var(--border)}h2{text-align:center;margin-bottom:40px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}.card{background:var(--surface);border:1px solid var(--border);padding:28px;border-radius:6px}
+    footer{border-top:1px solid var(--border);padding:40px 0;text-align:center;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header><div class="container"><nav><div class="logo">سارا محمدی</div><button class="theme-toggle" onclick="toggleTheme()">تیره / روشن</button></nav></div></header>
+  <section class="hero"><div class="container"><h1>فرانت‌اند دولوپر<br>با تمرکز روی جزئیات</h1><p>React، TypeScript و طراحی واجه‌های فارسی RTL. پورتفولیو منتخب پروژه‌ها و تجربه کاری.</p><a href="#work" class="btn">مشاهده کارها</a><a href="#contact" class="btn" style="background:transparent;color:var(--accent);border:1px solid var(--accent)">تماس</a></div></section>
+  <section id="work"><div class="container"><h2>پروژه‌های منتخب</h2><div class="grid"><div class="card"><h3>داشبورد تحلیل داده</h3><p>React + Chart.js با پشتیبانی کامل RTL.</p></div><div class="card"><h3>فروشگاه اینترنتی</h3><p>واجه کاربری سریع و واکنش‌گرا.</p></div><div class="card"><h3>سیستم طراحی</h3><p>کمپوننت‌های قابل بازاستفاده فارسی.</p></div></div></div></section>
+  <section id="contact" style="text-align:center"><div class="container"><h2>برای همکاری آماده‌ام</h2><a href="mailto:sara@example.com" class="btn">ارسال پیام</a></div></section>
+  <footer><div class="container">سارا محمدی © 1405 — فرانت‌اند دولوپر</div></footer>
+  <script>function toggleTheme(){const h=document.documentElement;const c=h.getAttribute('data-theme')||'light';const n=c==='light'?'dark':'light';h.setAttribute('data-theme',n);localStorage.setItem('theme',n)}const s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s);</script>
+</body>
+</html>
